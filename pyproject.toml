@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hubspot-connectwise-company-sync"
+version = "0.1.0"
+description = "Review-first company reconciliation from HubSpot to ConnectWise PSA"
+requires-python = ">=3.10"
+
+[project.scripts]
+h2cw = "h2cw.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["h2cw*"]

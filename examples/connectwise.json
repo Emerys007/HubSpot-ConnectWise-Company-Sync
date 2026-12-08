@@ -1,0 +1,4 @@
+[
+  {"id":501,"name":"Acme Service","website":"https://acme.example","phoneNumber":"555-0100"},
+  {"id":502,"name":"Northwind Parts","website":"northwind.example","phoneNumber":"555-0102"}
+]

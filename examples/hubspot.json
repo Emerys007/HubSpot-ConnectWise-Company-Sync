@@ -1,0 +1,6 @@
+[
+  {"id":"101","properties":{"name":"Acme Services","domain":"acme.example","phone":"555-0101"}},
+  {"id":"102","properties":{"name":"Northwind Parts","domain":"northwind.example","phone":"555-0102"}},
+  {"id":"103","properties":{"name":"Duplicate Shop","domain":"duplicate.example"}},
+  {"id":"104","properties":{"name":"Duplicate Shop West","domain":"duplicate.example"}}
+]
