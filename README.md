@@ -1,5 +1,7 @@
 # HubSpot → ConnectWise company sync
 
+> **Hosted edition:** For a hosted two-way ConnectWise PSA and HubSpot sync (Free up to 25 ConnectWise companies, covering companies, contacts, tickets, opportunities, and Agreement MRR/ARR), see **[PSA Bridge for HubSpot](https://app-sync.com/connectwise-bridge)**.
+
 A small, review-first integration for reconciling HubSpot companies with ConnectWise PSA companies. It reads both systems, matches a company only when the normalized domain is unique on each side, and writes a JSON plan before touching ConnectWise. Missing domains, duplicate domains, and companies with no match stay in a review queue.
 
 The current slice updates the ConnectWise company name and phone number for existing matches. It does not rewrite the website used as the match key, create companies, delete records, or sync contacts. The project is under active development; live tenant behavior has not been verified yet.
